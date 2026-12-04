@@ -1,7 +1,7 @@
 ### Josh Bazar
 
 Solutions Architect at Dell Technologies.  
-On my own time, I audit open-source software, coordinate disclosures with maintainers, and ship patches upstream for fun through [Anvil Point Security](https://anvilpointsecurity.com), a personal side project.
+On my own time, I audit open-source software, coordinate disclosures with maintainers, and ship patches upstream through [Anvil Point Security](https://anvilpointsecurity.com).
 
 #### Selected security & hardening
 
