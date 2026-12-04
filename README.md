@@ -22,9 +22,3 @@ On my own time, I audit open-source software, coordinate disclosures with mainta
 - **modflowpy/flopy**: [Tests for signed magnitudes in 1-D face flow](https://github.com/modflowpy/flopy/pull/2846)
 
 Browse everything in [my merged pull requests](https://github.com/search?q=author%3ATameTheGame+is%3Apr+is%3Amerged+-user%3ATameTheGame&type=pullrequests).
-
-#### Projects
-
-- **[Evidence-Led Agentic Development](https://github.com/TameTheGame/evidence-led-agentic-development)**: Provider-neutral method and reference protocol for proportionate AI-assisted software delivery.
-
-More in [my repositories](https://github.com/TameTheGame?tab=repositories).
