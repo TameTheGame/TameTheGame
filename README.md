@@ -1,8 +1,7 @@
 ### Josh Bazar
 
 Solutions Architect at Dell Technologies.  
-On my own time, I audit open-source software, coordinate disclosures with maintainers, and ship patches upstream for fun through [Anvil Point Security](https://anvilpointsecurity.com), a personal side project.
-
+On my own time, I audit open-source software, coordinate disclosures with maintainers, and ship patches upstream through [Anvil Point Security](https://anvilpointsecurity.com).
 #### Security & hardening
 
 - **unpoller**: [Verify the `api.ui.com` certificate in remote mode](https://github.com/unpoller/unpoller/pull/1135) · [Mask the InfluxDB token and OTel API key in the web server](https://github.com/unpoller/unpoller/pull/1136)
@@ -11,7 +10,7 @@ On my own time, I audit open-source software, coordinate disclosures with mainta
 - **homarr**: [Log the client IP on failed logins](https://github.com/homarr-labs/homarr/pull/7242)
 - **Facepunch/garrysmod**: [Enforce `AdminOnly` checks when spawning vehicles](https://github.com/Facepunch/garrysmod/pull/2564)
 - **wiremod/wire**: [Check prop protection before sockets weld to plugs](https://github.com/wiremod/wire/pull/3761)
-
+  
 #### Other upstream work
 
 - **microsoft/apm**: [Corporate CA bundle support for package HTTPS](https://github.com/microsoft/apm/pull/2741)
@@ -26,7 +25,3 @@ Browse everything in [my merged pull requests](https://github.com/search?q=autho
 #### Projects
 
 - **[Evidence-Led Agentic Development](https://github.com/TameTheGame/evidence-led-agentic-development)**: Provider-neutral method and reference protocol for proportionate AI-assisted software delivery.
-
----
-
-*Personal account. Open-source work here is independent and done outside of work.*
