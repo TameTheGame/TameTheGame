@@ -1,7 +1,7 @@
 ### Josh Bazar
 
-Co-founder of [Anvil Point Security](https://anvilpointsecurity.com). Solutions Architect at Dell Technologies.  
-I audit open-source software, coordinate disclosures with maintainers, and ship patches upstream.
+Solutions Architect at Dell Technologies.  
+On my own time, I audit open-source software, coordinate disclosures with maintainers, and ship patches upstream for fun through [Anvil Point Security](https://anvilpointsecurity.com), a personal side project.
 
 #### Security & hardening
 
@@ -26,3 +26,7 @@ Browse everything in [my merged pull requests](https://github.com/search?q=autho
 #### Projects
 
 - **[Evidence-Led Agentic Development](https://github.com/TameTheGame/evidence-led-agentic-development)**: Provider-neutral method and reference protocol for proportionate AI-assisted software delivery.
+
+---
+
+*Personal account. Open-source work here is independent and done outside of work.*
